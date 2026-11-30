@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Design tokens: change a value here and it updates across the whole site */
+@theme {
+  --color-brand: #2a4862;
+  --color-brand-dark: #1d3347;
+  --color-brand-light: #e8eef3;
+  --color-ivory: #faf7f2;
+  --color-ink: #14202b;
+  --color-accent: #c9a24a;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* Fade-in-and-rise animation, used as the class "animate-fade-up" */
+  --animate-fade-up: fade-up 0.8s ease-out both;
+
+  /* Endless horizontal scroll, used as the class "animate-marquee" */
+  --animate-marquee: marquee 60s linear infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+/* Base styles applied to the whole page */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
