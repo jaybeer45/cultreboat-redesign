@@ -3,7 +3,7 @@ import { Link, NavLink } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 import Container from '../ui/Container'
 import Button from '../ui/Button'
-import { navLinks, ctaLink } from '../../data/navLInks'
+import { navLinks, ctaLink } from '../../data/navLinks'
 
 const baseLinkStyles = 'font-medium tracking-wide transition-colors duration-300'
 const idleLinkStyles = 'text-ink/70 hover:text-brand'
