@@ -1,5 +1,5 @@
 import Container from '../ui/Container'
-import { clientLogos } from '../../data/clients'
+import { clientLogos } from '../../data/client'
 
 // One full row of logos. The marquee renders this twice for a seamless loop.
 function LogoRow({ hidden = false }) {
